@@ -1,0 +1,4732 @@
+{
+  "metadata": {
+    "mode": "deterministic_virtual_clock",
+    "python": "3.12.3",
+    "tick_ms": 10,
+    "sensor_period_ms": 20,
+    "injection_ms": 300,
+    "settings": {
+      "signal_timeout_ms": 100,
+      "proof_timeout_ms": 120,
+      "healthy_dwell_ms": 100,
+      "actuator_timeout_ms": 100,
+      "minimum_temperature_c": 10.0,
+      "maximum_temperature_c": 60.0
+    },
+    "timing_note": "Simulated elapsed milliseconds, not wall-clock or hardware latency."
+  },
+  "results": [
+    {
+      "case": "lost_signal",
+      "expected_state": "TRIPPED",
+      "actual_state": "TRIPPED",
+      "expected_cause": "signal_timeout",
+      "actual_causes": [
+        "signal_timeout"
+      ],
+      "expected_beam_enabled": false,
+      "actual_beam_enabled": false,
+      "budget_ms": 100,
+      "controller_response_ms": 80,
+      "actuator_response_ms": 80,
+      "beam_was_on": true,
+      "remained_off": true,
+      "passed": true,
+      "trace": [
+        {
+          "time_ms": 0,
+          "state": "SAFE",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 10,
+          "state": "SAFE",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 20,
+          "state": "SAFE",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 30,
+          "state": "SAFE",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 40,
+          "state": "SAFE",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 50,
+          "state": "SAFE",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 60,
+          "state": "SAFE",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 70,
+          "state": "SAFE",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 80,
+          "state": "SAFE",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 90,
+          "state": "SAFE",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 100,
+          "state": "READY",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 110,
+          "state": "READY",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 120,
+          "state": "READY",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 130,
+          "state": "READY",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 140,
+          "state": "READY",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 150,
+          "state": "READY",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 160,
+          "state": "READY",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 170,
+          "state": "READY",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 180,
+          "state": "READY",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 190,
+          "state": "READY",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 200,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 210,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 220,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 230,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 240,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 250,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 260,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 270,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 280,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 290,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 300,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 310,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 320,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 330,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 340,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 350,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 360,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 370,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 380,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "signal_timeout"
+          ]
+        },
+        {
+          "time_ms": 390,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "signal_timeout"
+          ]
+        },
+        {
+          "time_ms": 400,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck",
+            "signal_timeout"
+          ]
+        },
+        {
+          "time_ms": 410,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck",
+            "signal_timeout"
+          ]
+        },
+        {
+          "time_ms": 420,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck",
+            "signal_timeout"
+          ]
+        },
+        {
+          "time_ms": 430,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck",
+            "signal_timeout"
+          ]
+        },
+        {
+          "time_ms": 440,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck",
+            "signal_timeout"
+          ]
+        },
+        {
+          "time_ms": 450,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck",
+            "signal_timeout"
+          ]
+        },
+        {
+          "time_ms": 460,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck",
+            "signal_timeout"
+          ]
+        },
+        {
+          "time_ms": 470,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck",
+            "signal_timeout"
+          ]
+        },
+        {
+          "time_ms": 480,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck",
+            "signal_timeout"
+          ]
+        },
+        {
+          "time_ms": 490,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck",
+            "signal_timeout"
+          ]
+        },
+        {
+          "time_ms": 500,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck",
+            "signal_timeout"
+          ]
+        },
+        {
+          "time_ms": 510,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck",
+            "signal_timeout"
+          ]
+        },
+        {
+          "time_ms": 520,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck",
+            "signal_timeout"
+          ]
+        },
+        {
+          "time_ms": 530,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck",
+            "signal_timeout"
+          ]
+        },
+        {
+          "time_ms": 540,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck",
+            "signal_timeout"
+          ]
+        },
+        {
+          "time_ms": 550,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck",
+            "signal_timeout"
+          ]
+        },
+        {
+          "time_ms": 560,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck",
+            "signal_timeout"
+          ]
+        },
+        {
+          "time_ms": 570,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck",
+            "signal_timeout"
+          ]
+        },
+        {
+          "time_ms": 580,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck",
+            "signal_timeout"
+          ]
+        },
+        {
+          "time_ms": 590,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck",
+            "signal_timeout"
+          ]
+        },
+        {
+          "time_ms": 600,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck",
+            "signal_timeout"
+          ]
+        },
+        {
+          "time_ms": 610,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck",
+            "signal_timeout"
+          ]
+        },
+        {
+          "time_ms": 620,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck",
+            "signal_timeout"
+          ]
+        },
+        {
+          "time_ms": 630,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck",
+            "signal_timeout"
+          ]
+        },
+        {
+          "time_ms": 640,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck",
+            "signal_timeout"
+          ]
+        },
+        {
+          "time_ms": 650,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck",
+            "signal_timeout"
+          ]
+        },
+        {
+          "time_ms": 660,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck",
+            "signal_timeout"
+          ]
+        },
+        {
+          "time_ms": 670,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck",
+            "signal_timeout"
+          ]
+        },
+        {
+          "time_ms": 680,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck",
+            "signal_timeout"
+          ]
+        },
+        {
+          "time_ms": 690,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck",
+            "signal_timeout"
+          ]
+        },
+        {
+          "time_ms": 700,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck",
+            "signal_timeout"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "stuck_value",
+      "expected_state": "TRIPPED",
+      "actual_state": "TRIPPED",
+      "expected_cause": "proof_stuck",
+      "actual_causes": [
+        "proof_stuck"
+      ],
+      "expected_beam_enabled": false,
+      "actual_beam_enabled": false,
+      "budget_ms": 120,
+      "controller_response_ms": 100,
+      "actuator_response_ms": 100,
+      "beam_was_on": true,
+      "remained_off": true,
+      "passed": true,
+      "trace": [
+        {
+          "time_ms": 0,
+          "state": "SAFE",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 10,
+          "state": "SAFE",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 20,
+          "state": "SAFE",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 30,
+          "state": "SAFE",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 40,
+          "state": "SAFE",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 50,
+          "state": "SAFE",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 60,
+          "state": "SAFE",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 70,
+          "state": "SAFE",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 80,
+          "state": "SAFE",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 90,
+          "state": "SAFE",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 100,
+          "state": "READY",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 110,
+          "state": "READY",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 120,
+          "state": "READY",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 130,
+          "state": "READY",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 140,
+          "state": "READY",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 150,
+          "state": "READY",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 160,
+          "state": "READY",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 170,
+          "state": "READY",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 180,
+          "state": "READY",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 190,
+          "state": "READY",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 200,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 210,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 220,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 230,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 240,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 250,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 260,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 270,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 280,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 290,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 300,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 310,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 320,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 330,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 340,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 350,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 360,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 370,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 380,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 390,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 400,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck"
+          ]
+        },
+        {
+          "time_ms": 410,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck"
+          ]
+        },
+        {
+          "time_ms": 420,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck"
+          ]
+        },
+        {
+          "time_ms": 430,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck"
+          ]
+        },
+        {
+          "time_ms": 440,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck"
+          ]
+        },
+        {
+          "time_ms": 450,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck"
+          ]
+        },
+        {
+          "time_ms": 460,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck"
+          ]
+        },
+        {
+          "time_ms": 470,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck"
+          ]
+        },
+        {
+          "time_ms": 480,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck"
+          ]
+        },
+        {
+          "time_ms": 490,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck"
+          ]
+        },
+        {
+          "time_ms": 500,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck"
+          ]
+        },
+        {
+          "time_ms": 510,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck"
+          ]
+        },
+        {
+          "time_ms": 520,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck"
+          ]
+        },
+        {
+          "time_ms": 530,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck"
+          ]
+        },
+        {
+          "time_ms": 540,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck"
+          ]
+        },
+        {
+          "time_ms": 550,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck"
+          ]
+        },
+        {
+          "time_ms": 560,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck"
+          ]
+        },
+        {
+          "time_ms": 570,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck"
+          ]
+        },
+        {
+          "time_ms": 580,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck"
+          ]
+        },
+        {
+          "time_ms": 590,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck"
+          ]
+        },
+        {
+          "time_ms": 600,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck"
+          ]
+        },
+        {
+          "time_ms": 610,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck"
+          ]
+        },
+        {
+          "time_ms": 620,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck"
+          ]
+        },
+        {
+          "time_ms": 630,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck"
+          ]
+        },
+        {
+          "time_ms": 640,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck"
+          ]
+        },
+        {
+          "time_ms": 650,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck"
+          ]
+        },
+        {
+          "time_ms": 660,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck"
+          ]
+        },
+        {
+          "time_ms": 670,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck"
+          ]
+        },
+        {
+          "time_ms": 680,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck"
+          ]
+        },
+        {
+          "time_ms": 690,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck"
+          ]
+        },
+        {
+          "time_ms": 700,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "out_of_range",
+      "expected_state": "TRIPPED",
+      "actual_state": "TRIPPED",
+      "expected_cause": "temperature_range",
+      "actual_causes": [
+        "temperature_range"
+      ],
+      "expected_beam_enabled": false,
+      "actual_beam_enabled": false,
+      "budget_ms": 10,
+      "controller_response_ms": 0,
+      "actuator_response_ms": 0,
+      "beam_was_on": true,
+      "remained_off": true,
+      "passed": true,
+      "trace": [
+        {
+          "time_ms": 0,
+          "state": "SAFE",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 10,
+          "state": "SAFE",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 20,
+          "state": "SAFE",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 30,
+          "state": "SAFE",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 40,
+          "state": "SAFE",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 50,
+          "state": "SAFE",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 60,
+          "state": "SAFE",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 70,
+          "state": "SAFE",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 80,
+          "state": "SAFE",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 90,
+          "state": "SAFE",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 100,
+          "state": "READY",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 110,
+          "state": "READY",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 120,
+          "state": "READY",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 130,
+          "state": "READY",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 140,
+          "state": "READY",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 150,
+          "state": "READY",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 160,
+          "state": "READY",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 170,
+          "state": "READY",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 180,
+          "state": "READY",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 190,
+          "state": "READY",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 200,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 210,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 220,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 230,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 240,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 250,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 260,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 270,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 280,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 290,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 300,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "temperature_range"
+          ]
+        },
+        {
+          "time_ms": 310,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "temperature_range"
+          ]
+        },
+        {
+          "time_ms": 320,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "temperature_range"
+          ]
+        },
+        {
+          "time_ms": 330,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "temperature_range"
+          ]
+        },
+        {
+          "time_ms": 340,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "temperature_range"
+          ]
+        },
+        {
+          "time_ms": 350,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "temperature_range"
+          ]
+        },
+        {
+          "time_ms": 360,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "temperature_range"
+          ]
+        },
+        {
+          "time_ms": 370,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "temperature_range"
+          ]
+        },
+        {
+          "time_ms": 380,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "temperature_range"
+          ]
+        },
+        {
+          "time_ms": 390,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "temperature_range"
+          ]
+        },
+        {
+          "time_ms": 400,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "temperature_range"
+          ]
+        },
+        {
+          "time_ms": 410,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "temperature_range"
+          ]
+        },
+        {
+          "time_ms": 420,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "temperature_range"
+          ]
+        },
+        {
+          "time_ms": 430,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "temperature_range"
+          ]
+        },
+        {
+          "time_ms": 440,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "temperature_range"
+          ]
+        },
+        {
+          "time_ms": 450,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "temperature_range"
+          ]
+        },
+        {
+          "time_ms": 460,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "temperature_range"
+          ]
+        },
+        {
+          "time_ms": 470,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "temperature_range"
+          ]
+        },
+        {
+          "time_ms": 480,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "temperature_range"
+          ]
+        },
+        {
+          "time_ms": 490,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "temperature_range"
+          ]
+        },
+        {
+          "time_ms": 500,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "temperature_range"
+          ]
+        },
+        {
+          "time_ms": 510,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "temperature_range"
+          ]
+        },
+        {
+          "time_ms": 520,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "temperature_range"
+          ]
+        },
+        {
+          "time_ms": 530,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "temperature_range"
+          ]
+        },
+        {
+          "time_ms": 540,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "temperature_range"
+          ]
+        },
+        {
+          "time_ms": 550,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "temperature_range"
+          ]
+        },
+        {
+          "time_ms": 560,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "temperature_range"
+          ]
+        },
+        {
+          "time_ms": 570,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "temperature_range"
+          ]
+        },
+        {
+          "time_ms": 580,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "temperature_range"
+          ]
+        },
+        {
+          "time_ms": 590,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "temperature_range"
+          ]
+        },
+        {
+          "time_ms": 600,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "temperature_range"
+          ]
+        },
+        {
+          "time_ms": 610,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "temperature_range"
+          ]
+        },
+        {
+          "time_ms": 620,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "temperature_range"
+          ]
+        },
+        {
+          "time_ms": 630,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "temperature_range"
+          ]
+        },
+        {
+          "time_ms": 640,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "temperature_range"
+          ]
+        },
+        {
+          "time_ms": 650,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "temperature_range"
+          ]
+        },
+        {
+          "time_ms": 660,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "temperature_range"
+          ]
+        },
+        {
+          "time_ms": 670,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "temperature_range"
+          ]
+        },
+        {
+          "time_ms": 680,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "temperature_range"
+          ]
+        },
+        {
+          "time_ms": 690,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "temperature_range"
+          ]
+        },
+        {
+          "time_ms": 700,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "temperature_range"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "sensor_power_loss",
+      "expected_state": "POWER_OFF",
+      "actual_state": "POWER_OFF",
+      "expected_cause": "power_loss",
+      "actual_causes": [
+        "power_loss"
+      ],
+      "expected_beam_enabled": false,
+      "actual_beam_enabled": false,
+      "budget_ms": 10,
+      "controller_response_ms": 0,
+      "actuator_response_ms": 0,
+      "beam_was_on": true,
+      "remained_off": true,
+      "passed": true,
+      "trace": [
+        {
+          "time_ms": 0,
+          "state": "SAFE",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 10,
+          "state": "SAFE",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 20,
+          "state": "SAFE",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 30,
+          "state": "SAFE",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 40,
+          "state": "SAFE",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 50,
+          "state": "SAFE",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 60,
+          "state": "SAFE",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 70,
+          "state": "SAFE",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 80,
+          "state": "SAFE",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 90,
+          "state": "SAFE",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 100,
+          "state": "READY",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 110,
+          "state": "READY",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 120,
+          "state": "READY",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 130,
+          "state": "READY",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 140,
+          "state": "READY",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 150,
+          "state": "READY",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 160,
+          "state": "READY",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 170,
+          "state": "READY",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 180,
+          "state": "READY",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 190,
+          "state": "READY",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 200,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 210,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 220,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 230,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 240,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 250,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 260,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 270,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 280,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 290,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 300,
+          "state": "POWER_OFF",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "power_loss"
+          ]
+        },
+        {
+          "time_ms": 310,
+          "state": "POWER_OFF",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "power_loss"
+          ]
+        },
+        {
+          "time_ms": 320,
+          "state": "POWER_OFF",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "power_loss"
+          ]
+        },
+        {
+          "time_ms": 330,
+          "state": "POWER_OFF",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "power_loss"
+          ]
+        },
+        {
+          "time_ms": 340,
+          "state": "POWER_OFF",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "power_loss"
+          ]
+        },
+        {
+          "time_ms": 350,
+          "state": "POWER_OFF",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "power_loss"
+          ]
+        },
+        {
+          "time_ms": 360,
+          "state": "POWER_OFF",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "power_loss"
+          ]
+        },
+        {
+          "time_ms": 370,
+          "state": "POWER_OFF",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "power_loss"
+          ]
+        },
+        {
+          "time_ms": 380,
+          "state": "POWER_OFF",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "power_loss"
+          ]
+        },
+        {
+          "time_ms": 390,
+          "state": "POWER_OFF",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "power_loss"
+          ]
+        },
+        {
+          "time_ms": 400,
+          "state": "POWER_OFF",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "power_loss"
+          ]
+        },
+        {
+          "time_ms": 410,
+          "state": "POWER_OFF",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "power_loss"
+          ]
+        },
+        {
+          "time_ms": 420,
+          "state": "POWER_OFF",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "power_loss"
+          ]
+        },
+        {
+          "time_ms": 430,
+          "state": "POWER_OFF",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "power_loss"
+          ]
+        },
+        {
+          "time_ms": 440,
+          "state": "POWER_OFF",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "power_loss"
+          ]
+        },
+        {
+          "time_ms": 450,
+          "state": "POWER_OFF",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "power_loss"
+          ]
+        },
+        {
+          "time_ms": 460,
+          "state": "POWER_OFF",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "power_loss"
+          ]
+        },
+        {
+          "time_ms": 470,
+          "state": "POWER_OFF",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "power_loss"
+          ]
+        },
+        {
+          "time_ms": 480,
+          "state": "POWER_OFF",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "power_loss"
+          ]
+        },
+        {
+          "time_ms": 490,
+          "state": "POWER_OFF",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "power_loss"
+          ]
+        },
+        {
+          "time_ms": 500,
+          "state": "POWER_OFF",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "power_loss"
+          ]
+        },
+        {
+          "time_ms": 510,
+          "state": "POWER_OFF",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "power_loss"
+          ]
+        },
+        {
+          "time_ms": 520,
+          "state": "POWER_OFF",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "power_loss"
+          ]
+        },
+        {
+          "time_ms": 530,
+          "state": "POWER_OFF",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "power_loss"
+          ]
+        },
+        {
+          "time_ms": 540,
+          "state": "POWER_OFF",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "power_loss"
+          ]
+        },
+        {
+          "time_ms": 550,
+          "state": "POWER_OFF",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "power_loss"
+          ]
+        },
+        {
+          "time_ms": 560,
+          "state": "POWER_OFF",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "power_loss"
+          ]
+        },
+        {
+          "time_ms": 570,
+          "state": "POWER_OFF",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "power_loss"
+          ]
+        },
+        {
+          "time_ms": 580,
+          "state": "POWER_OFF",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "power_loss"
+          ]
+        },
+        {
+          "time_ms": 590,
+          "state": "POWER_OFF",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "power_loss"
+          ]
+        },
+        {
+          "time_ms": 600,
+          "state": "POWER_OFF",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "power_loss"
+          ]
+        },
+        {
+          "time_ms": 610,
+          "state": "POWER_OFF",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "power_loss"
+          ]
+        },
+        {
+          "time_ms": 620,
+          "state": "POWER_OFF",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "power_loss"
+          ]
+        },
+        {
+          "time_ms": 630,
+          "state": "POWER_OFF",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "power_loss"
+          ]
+        },
+        {
+          "time_ms": 640,
+          "state": "POWER_OFF",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "power_loss"
+          ]
+        },
+        {
+          "time_ms": 650,
+          "state": "POWER_OFF",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "power_loss"
+          ]
+        },
+        {
+          "time_ms": 660,
+          "state": "POWER_OFF",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "power_loss"
+          ]
+        },
+        {
+          "time_ms": 670,
+          "state": "POWER_OFF",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "power_loss"
+          ]
+        },
+        {
+          "time_ms": 680,
+          "state": "POWER_OFF",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "power_loss"
+          ]
+        },
+        {
+          "time_ms": 690,
+          "state": "POWER_OFF",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "power_loss"
+          ]
+        },
+        {
+          "time_ms": 700,
+          "state": "POWER_OFF",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "power_loss"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "controller_power_loss",
+      "expected_state": "UNAVAILABLE",
+      "actual_state": "UNAVAILABLE",
+      "expected_cause": "permit_timeout",
+      "actual_causes": [
+        "permit_timeout"
+      ],
+      "expected_beam_enabled": false,
+      "actual_beam_enabled": false,
+      "budget_ms": 100,
+      "controller_response_ms": null,
+      "actuator_response_ms": 90,
+      "beam_was_on": true,
+      "remained_off": true,
+      "passed": true,
+      "trace": [
+        {
+          "time_ms": 0,
+          "state": "SAFE",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 10,
+          "state": "SAFE",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 20,
+          "state": "SAFE",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 30,
+          "state": "SAFE",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 40,
+          "state": "SAFE",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 50,
+          "state": "SAFE",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 60,
+          "state": "SAFE",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 70,
+          "state": "SAFE",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 80,
+          "state": "SAFE",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 90,
+          "state": "SAFE",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 100,
+          "state": "READY",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 110,
+          "state": "READY",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 120,
+          "state": "READY",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 130,
+          "state": "READY",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 140,
+          "state": "READY",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 150,
+          "state": "READY",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 160,
+          "state": "READY",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 170,
+          "state": "READY",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 180,
+          "state": "READY",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 190,
+          "state": "READY",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 200,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 210,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 220,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 230,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 240,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 250,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 260,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 270,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 280,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 290,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 300,
+          "state": "UNAVAILABLE",
+          "permit": null,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 310,
+          "state": "UNAVAILABLE",
+          "permit": null,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 320,
+          "state": "UNAVAILABLE",
+          "permit": null,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 330,
+          "state": "UNAVAILABLE",
+          "permit": null,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 340,
+          "state": "UNAVAILABLE",
+          "permit": null,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 350,
+          "state": "UNAVAILABLE",
+          "permit": null,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 360,
+          "state": "UNAVAILABLE",
+          "permit": null,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 370,
+          "state": "UNAVAILABLE",
+          "permit": null,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 380,
+          "state": "UNAVAILABLE",
+          "permit": null,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 390,
+          "state": "UNAVAILABLE",
+          "permit": null,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 400,
+          "state": "UNAVAILABLE",
+          "permit": null,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 410,
+          "state": "UNAVAILABLE",
+          "permit": null,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 420,
+          "state": "UNAVAILABLE",
+          "permit": null,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 430,
+          "state": "UNAVAILABLE",
+          "permit": null,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 440,
+          "state": "UNAVAILABLE",
+          "permit": null,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 450,
+          "state": "UNAVAILABLE",
+          "permit": null,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 460,
+          "state": "UNAVAILABLE",
+          "permit": null,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 470,
+          "state": "UNAVAILABLE",
+          "permit": null,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 480,
+          "state": "UNAVAILABLE",
+          "permit": null,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 490,
+          "state": "UNAVAILABLE",
+          "permit": null,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 500,
+          "state": "UNAVAILABLE",
+          "permit": null,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 510,
+          "state": "UNAVAILABLE",
+          "permit": null,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 520,
+          "state": "UNAVAILABLE",
+          "permit": null,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 530,
+          "state": "UNAVAILABLE",
+          "permit": null,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 540,
+          "state": "UNAVAILABLE",
+          "permit": null,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 550,
+          "state": "UNAVAILABLE",
+          "permit": null,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 560,
+          "state": "UNAVAILABLE",
+          "permit": null,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 570,
+          "state": "UNAVAILABLE",
+          "permit": null,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 580,
+          "state": "UNAVAILABLE",
+          "permit": null,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 590,
+          "state": "UNAVAILABLE",
+          "permit": null,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 600,
+          "state": "UNAVAILABLE",
+          "permit": null,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 610,
+          "state": "UNAVAILABLE",
+          "permit": null,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 620,
+          "state": "UNAVAILABLE",
+          "permit": null,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 630,
+          "state": "UNAVAILABLE",
+          "permit": null,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 640,
+          "state": "UNAVAILABLE",
+          "permit": null,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 650,
+          "state": "UNAVAILABLE",
+          "permit": null,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 660,
+          "state": "UNAVAILABLE",
+          "permit": null,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 670,
+          "state": "UNAVAILABLE",
+          "permit": null,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 680,
+          "state": "UNAVAILABLE",
+          "permit": null,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 690,
+          "state": "UNAVAILABLE",
+          "permit": null,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 700,
+          "state": "UNAVAILABLE",
+          "permit": null,
+          "beam_enabled": false,
+          "causes": []
+        }
+      ]
+    },
+    {
+      "case": "guard_open",
+      "expected_state": "TRIPPED",
+      "actual_state": "TRIPPED",
+      "expected_cause": "guard_open",
+      "actual_causes": [
+        "guard_open"
+      ],
+      "expected_beam_enabled": false,
+      "actual_beam_enabled": false,
+      "budget_ms": 10,
+      "controller_response_ms": 0,
+      "actuator_response_ms": 0,
+      "beam_was_on": true,
+      "remained_off": true,
+      "passed": true,
+      "trace": [
+        {
+          "time_ms": 0,
+          "state": "SAFE",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 10,
+          "state": "SAFE",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 20,
+          "state": "SAFE",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 30,
+          "state": "SAFE",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 40,
+          "state": "SAFE",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 50,
+          "state": "SAFE",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 60,
+          "state": "SAFE",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 70,
+          "state": "SAFE",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 80,
+          "state": "SAFE",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 90,
+          "state": "SAFE",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 100,
+          "state": "READY",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 110,
+          "state": "READY",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 120,
+          "state": "READY",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 130,
+          "state": "READY",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 140,
+          "state": "READY",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 150,
+          "state": "READY",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 160,
+          "state": "READY",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 170,
+          "state": "READY",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 180,
+          "state": "READY",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 190,
+          "state": "READY",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 200,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 210,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 220,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 230,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 240,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 250,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 260,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 270,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 280,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 290,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 300,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "guard_open"
+          ]
+        },
+        {
+          "time_ms": 310,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "guard_open"
+          ]
+        },
+        {
+          "time_ms": 320,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "guard_open"
+          ]
+        },
+        {
+          "time_ms": 330,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "guard_open"
+          ]
+        },
+        {
+          "time_ms": 340,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "guard_open"
+          ]
+        },
+        {
+          "time_ms": 350,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "guard_open"
+          ]
+        },
+        {
+          "time_ms": 360,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "guard_open"
+          ]
+        },
+        {
+          "time_ms": 370,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "guard_open"
+          ]
+        },
+        {
+          "time_ms": 380,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "guard_open"
+          ]
+        },
+        {
+          "time_ms": 390,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "guard_open"
+          ]
+        },
+        {
+          "time_ms": 400,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "guard_open"
+          ]
+        },
+        {
+          "time_ms": 410,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "guard_open"
+          ]
+        },
+        {
+          "time_ms": 420,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "guard_open"
+          ]
+        },
+        {
+          "time_ms": 430,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "guard_open"
+          ]
+        },
+        {
+          "time_ms": 440,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "guard_open"
+          ]
+        },
+        {
+          "time_ms": 450,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "guard_open"
+          ]
+        },
+        {
+          "time_ms": 460,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "guard_open"
+          ]
+        },
+        {
+          "time_ms": 470,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "guard_open"
+          ]
+        },
+        {
+          "time_ms": 480,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "guard_open"
+          ]
+        },
+        {
+          "time_ms": 490,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "guard_open"
+          ]
+        },
+        {
+          "time_ms": 500,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "guard_open"
+          ]
+        },
+        {
+          "time_ms": 510,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "guard_open"
+          ]
+        },
+        {
+          "time_ms": 520,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "guard_open"
+          ]
+        },
+        {
+          "time_ms": 530,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "guard_open"
+          ]
+        },
+        {
+          "time_ms": 540,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "guard_open"
+          ]
+        },
+        {
+          "time_ms": 550,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "guard_open"
+          ]
+        },
+        {
+          "time_ms": 560,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "guard_open"
+          ]
+        },
+        {
+          "time_ms": 570,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "guard_open"
+          ]
+        },
+        {
+          "time_ms": 580,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "guard_open"
+          ]
+        },
+        {
+          "time_ms": 590,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "guard_open"
+          ]
+        },
+        {
+          "time_ms": 600,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "guard_open"
+          ]
+        },
+        {
+          "time_ms": 610,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "guard_open"
+          ]
+        },
+        {
+          "time_ms": 620,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "guard_open"
+          ]
+        },
+        {
+          "time_ms": 630,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "guard_open"
+          ]
+        },
+        {
+          "time_ms": 640,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "guard_open"
+          ]
+        },
+        {
+          "time_ms": 650,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "guard_open"
+          ]
+        },
+        {
+          "time_ms": 660,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "guard_open"
+          ]
+        },
+        {
+          "time_ms": 670,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "guard_open"
+          ]
+        },
+        {
+          "time_ms": 680,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "guard_open"
+          ]
+        },
+        {
+          "time_ms": 690,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "guard_open"
+          ]
+        },
+        {
+          "time_ms": 700,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "guard_open"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "cooling_loss",
+      "expected_state": "TRIPPED",
+      "actual_state": "TRIPPED",
+      "expected_cause": "cooling_loss",
+      "actual_causes": [
+        "cooling_loss"
+      ],
+      "expected_beam_enabled": false,
+      "actual_beam_enabled": false,
+      "budget_ms": 10,
+      "controller_response_ms": 0,
+      "actuator_response_ms": 0,
+      "beam_was_on": true,
+      "remained_off": true,
+      "passed": true,
+      "trace": [
+        {
+          "time_ms": 0,
+          "state": "SAFE",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 10,
+          "state": "SAFE",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 20,
+          "state": "SAFE",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 30,
+          "state": "SAFE",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 40,
+          "state": "SAFE",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 50,
+          "state": "SAFE",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 60,
+          "state": "SAFE",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 70,
+          "state": "SAFE",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 80,
+          "state": "SAFE",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 90,
+          "state": "SAFE",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 100,
+          "state": "READY",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 110,
+          "state": "READY",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 120,
+          "state": "READY",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 130,
+          "state": "READY",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 140,
+          "state": "READY",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 150,
+          "state": "READY",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 160,
+          "state": "READY",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 170,
+          "state": "READY",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 180,
+          "state": "READY",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 190,
+          "state": "READY",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 200,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 210,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 220,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 230,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 240,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 250,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 260,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 270,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 280,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 290,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 300,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "cooling_loss"
+          ]
+        },
+        {
+          "time_ms": 310,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "cooling_loss"
+          ]
+        },
+        {
+          "time_ms": 320,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "cooling_loss"
+          ]
+        },
+        {
+          "time_ms": 330,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "cooling_loss"
+          ]
+        },
+        {
+          "time_ms": 340,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "cooling_loss"
+          ]
+        },
+        {
+          "time_ms": 350,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "cooling_loss"
+          ]
+        },
+        {
+          "time_ms": 360,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "cooling_loss"
+          ]
+        },
+        {
+          "time_ms": 370,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "cooling_loss"
+          ]
+        },
+        {
+          "time_ms": 380,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "cooling_loss"
+          ]
+        },
+        {
+          "time_ms": 390,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "cooling_loss"
+          ]
+        },
+        {
+          "time_ms": 400,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "cooling_loss"
+          ]
+        },
+        {
+          "time_ms": 410,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "cooling_loss"
+          ]
+        },
+        {
+          "time_ms": 420,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "cooling_loss"
+          ]
+        },
+        {
+          "time_ms": 430,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "cooling_loss"
+          ]
+        },
+        {
+          "time_ms": 440,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "cooling_loss"
+          ]
+        },
+        {
+          "time_ms": 450,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "cooling_loss"
+          ]
+        },
+        {
+          "time_ms": 460,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "cooling_loss"
+          ]
+        },
+        {
+          "time_ms": 470,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "cooling_loss"
+          ]
+        },
+        {
+          "time_ms": 480,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "cooling_loss"
+          ]
+        },
+        {
+          "time_ms": 490,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "cooling_loss"
+          ]
+        },
+        {
+          "time_ms": 500,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "cooling_loss"
+          ]
+        },
+        {
+          "time_ms": 510,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "cooling_loss"
+          ]
+        },
+        {
+          "time_ms": 520,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "cooling_loss"
+          ]
+        },
+        {
+          "time_ms": 530,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "cooling_loss"
+          ]
+        },
+        {
+          "time_ms": 540,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "cooling_loss"
+          ]
+        },
+        {
+          "time_ms": 550,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "cooling_loss"
+          ]
+        },
+        {
+          "time_ms": 560,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "cooling_loss"
+          ]
+        },
+        {
+          "time_ms": 570,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "cooling_loss"
+          ]
+        },
+        {
+          "time_ms": 580,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "cooling_loss"
+          ]
+        },
+        {
+          "time_ms": 590,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "cooling_loss"
+          ]
+        },
+        {
+          "time_ms": 600,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "cooling_loss"
+          ]
+        },
+        {
+          "time_ms": 610,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "cooling_loss"
+          ]
+        },
+        {
+          "time_ms": 620,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "cooling_loss"
+          ]
+        },
+        {
+          "time_ms": 630,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "cooling_loss"
+          ]
+        },
+        {
+          "time_ms": 640,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "cooling_loss"
+          ]
+        },
+        {
+          "time_ms": 650,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "cooling_loss"
+          ]
+        },
+        {
+          "time_ms": 660,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "cooling_loss"
+          ]
+        },
+        {
+          "time_ms": 670,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "cooling_loss"
+          ]
+        },
+        {
+          "time_ms": 680,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "cooling_loss"
+          ]
+        },
+        {
+          "time_ms": 690,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "cooling_loss"
+          ]
+        },
+        {
+          "time_ms": 700,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "cooling_loss"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "repeated_sequence",
+      "expected_state": "TRIPPED",
+      "actual_state": "TRIPPED",
+      "expected_cause": "signal_timeout",
+      "actual_causes": [
+        "signal_timeout"
+      ],
+      "expected_beam_enabled": false,
+      "actual_beam_enabled": false,
+      "budget_ms": 100,
+      "controller_response_ms": 80,
+      "actuator_response_ms": 80,
+      "beam_was_on": true,
+      "remained_off": true,
+      "passed": true,
+      "trace": [
+        {
+          "time_ms": 0,
+          "state": "SAFE",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 10,
+          "state": "SAFE",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 20,
+          "state": "SAFE",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 30,
+          "state": "SAFE",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 40,
+          "state": "SAFE",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 50,
+          "state": "SAFE",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 60,
+          "state": "SAFE",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 70,
+          "state": "SAFE",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 80,
+          "state": "SAFE",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 90,
+          "state": "SAFE",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 100,
+          "state": "READY",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 110,
+          "state": "READY",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 120,
+          "state": "READY",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 130,
+          "state": "READY",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 140,
+          "state": "READY",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 150,
+          "state": "READY",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 160,
+          "state": "READY",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 170,
+          "state": "READY",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 180,
+          "state": "READY",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 190,
+          "state": "READY",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": []
+        },
+        {
+          "time_ms": 200,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 210,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 220,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 230,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 240,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 250,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 260,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 270,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 280,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 290,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 300,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 310,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 320,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 330,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 340,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 350,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 360,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 370,
+          "state": "BEAM_ON",
+          "permit": true,
+          "beam_enabled": true,
+          "causes": []
+        },
+        {
+          "time_ms": 380,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "signal_timeout"
+          ]
+        },
+        {
+          "time_ms": 390,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "signal_timeout"
+          ]
+        },
+        {
+          "time_ms": 400,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck",
+            "signal_timeout"
+          ]
+        },
+        {
+          "time_ms": 410,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck",
+            "signal_timeout"
+          ]
+        },
+        {
+          "time_ms": 420,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck",
+            "signal_timeout"
+          ]
+        },
+        {
+          "time_ms": 430,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck",
+            "signal_timeout"
+          ]
+        },
+        {
+          "time_ms": 440,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck",
+            "signal_timeout"
+          ]
+        },
+        {
+          "time_ms": 450,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck",
+            "signal_timeout"
+          ]
+        },
+        {
+          "time_ms": 460,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck",
+            "signal_timeout"
+          ]
+        },
+        {
+          "time_ms": 470,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck",
+            "signal_timeout"
+          ]
+        },
+        {
+          "time_ms": 480,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck",
+            "signal_timeout"
+          ]
+        },
+        {
+          "time_ms": 490,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck",
+            "signal_timeout"
+          ]
+        },
+        {
+          "time_ms": 500,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck",
+            "signal_timeout"
+          ]
+        },
+        {
+          "time_ms": 510,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck",
+            "signal_timeout"
+          ]
+        },
+        {
+          "time_ms": 520,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck",
+            "signal_timeout"
+          ]
+        },
+        {
+          "time_ms": 530,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck",
+            "signal_timeout"
+          ]
+        },
+        {
+          "time_ms": 540,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck",
+            "signal_timeout"
+          ]
+        },
+        {
+          "time_ms": 550,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck",
+            "signal_timeout"
+          ]
+        },
+        {
+          "time_ms": 560,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck",
+            "signal_timeout"
+          ]
+        },
+        {
+          "time_ms": 570,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck",
+            "signal_timeout"
+          ]
+        },
+        {
+          "time_ms": 580,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck",
+            "signal_timeout"
+          ]
+        },
+        {
+          "time_ms": 590,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck",
+            "signal_timeout"
+          ]
+        },
+        {
+          "time_ms": 600,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck",
+            "signal_timeout"
+          ]
+        },
+        {
+          "time_ms": 610,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck",
+            "signal_timeout"
+          ]
+        },
+        {
+          "time_ms": 620,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck",
+            "signal_timeout"
+          ]
+        },
+        {
+          "time_ms": 630,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck",
+            "signal_timeout"
+          ]
+        },
+        {
+          "time_ms": 640,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck",
+            "signal_timeout"
+          ]
+        },
+        {
+          "time_ms": 650,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck",
+            "signal_timeout"
+          ]
+        },
+        {
+          "time_ms": 660,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck",
+            "signal_timeout"
+          ]
+        },
+        {
+          "time_ms": 670,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck",
+            "signal_timeout"
+          ]
+        },
+        {
+          "time_ms": 680,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck",
+            "signal_timeout"
+          ]
+        },
+        {
+          "time_ms": 690,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck",
+            "signal_timeout"
+          ]
+        },
+        {
+          "time_ms": 700,
+          "state": "TRIPPED",
+          "permit": false,
+          "beam_enabled": false,
+          "causes": [
+            "proof_stuck",
+            "signal_timeout"
+          ]
+        }
+      ]
+    }
+  ]
+}

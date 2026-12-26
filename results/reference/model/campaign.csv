@@ -1,0 +1,9 @@
+case,expected_state,actual_state,expected_cause,actual_causes,expected_beam_enabled,actual_beam_enabled,budget_ms,controller_response_ms,actuator_response_ms,beam_was_on,remained_off,passed
+lost_signal,TRIPPED,TRIPPED,signal_timeout,['signal_timeout'],False,False,100,80,80,True,True,True
+stuck_value,TRIPPED,TRIPPED,proof_stuck,['proof_stuck'],False,False,120,100,100,True,True,True
+out_of_range,TRIPPED,TRIPPED,temperature_range,['temperature_range'],False,False,10,0,0,True,True,True
+sensor_power_loss,POWER_OFF,POWER_OFF,power_loss,['power_loss'],False,False,10,0,0,True,True,True
+controller_power_loss,UNAVAILABLE,UNAVAILABLE,permit_timeout,['permit_timeout'],False,False,100,,90,True,True,True
+guard_open,TRIPPED,TRIPPED,guard_open,['guard_open'],False,False,10,0,0,True,True,True
+cooling_loss,TRIPPED,TRIPPED,cooling_loss,['cooling_loss'],False,False,10,0,0,True,True,True
+repeated_sequence,TRIPPED,TRIPPED,signal_timeout,['signal_timeout'],False,False,100,80,80,True,True,True

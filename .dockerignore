@@ -1,0 +1,9 @@
+.git
+.venv
+__pycache__
+*.egg-info
+.ruff_cache
+artifacts
+build
+install
+log
